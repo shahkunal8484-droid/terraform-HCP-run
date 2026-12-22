@@ -4,6 +4,7 @@ resource "aws_vpc" "main" {
   enable_dns_support   = true
   tags = {
     Name = "dev-main-vpc"
+     Environment = "Development"
   }
 }
 
@@ -13,6 +14,7 @@ resource "aws_subnet" "private" {
   availability_zone = var.private_subnet_az
   tags = {
     Name = "dev-private-subnet"
+     Environment = "Development"
   }
 }
 
